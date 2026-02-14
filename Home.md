@@ -59,7 +59,7 @@ ChatZen integrates with a wide range of official and third-party API providers:
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/yourusername/ChatZen.git
+    git clone https://github.com/FISH200516/ChatZen.git
     ```
 2.  **Open in Android Studio**:
     - Ensure you have the latest version of Android Studio (Koala or later recommended).
